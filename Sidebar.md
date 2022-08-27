@@ -1,20 +1,20 @@
 [test team name](Home)
-Sprints
+#### Sprints
 * 1
 * 2
 * 3
 * 4
 * 5
-Reviews
+#### Reviews
 * 1
 * 2
 * 3
 * 4
 * 5
-Checklists
+#### Checklists
 * code insp
 * pull req rev
 * user exp
-Team
+#### Team
 * [Andrew Jelkin](Member)
 * Work Pref
