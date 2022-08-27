@@ -16,5 +16,5 @@
 * pull req rev
 * user exp
 #### Team
-* [Member](Andrew Jelkin)
+* [Andrew Jelkin](Member)
 * Work Pref
