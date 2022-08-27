@@ -16,5 +16,5 @@
 * pull req rev
 * user exp
 #### Team
-* [Andrew Jelkin](Member)
+* [Andrew Jelkin](https://github.com/Andrew-Jelkin25/Testrepo/wiki/Members#andrew-jelkin)
 * Work Pref
